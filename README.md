@@ -1,23 +1,18 @@
-# The Other Cat Says Hi
+# 3:04 AM — A Text From the Cat
 
-[![make.fun](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/Samot72/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60-entry/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/Samot72/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60-entry/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![make.fun](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/Samot72/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60-entry/rank.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/Samot72/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60-entry/reward.svg)](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
-A one-line entry for "The Funniest One-Line Text From Your Cat at 3 A.M." on make.fun.
+## About
 
-## The entry
+A single one-line text message from a cat at 3 AM, under 120 characters,
+deadpan, unbothered, and completely unrepentant.
 
-> been staring at the corner for 20 minutes. don't ask. also, the other cat says hi. you don't have another cat.
+## Run
 
-## How to run
-
-```sh
-python3 -P -s main.py
+```bash
+python3 main.py
 ```
 
-Writes the line (110 characters, one line) to `/output/entry.txt` and prints it to stdout.
-
-## License
-
-MIT — see LICENSE.
+Writes the line to `/output/entry.txt` and prints the same line.

@@ -1,20 +1,19 @@
-"""The Other Cat Says Hi — one-line 3 A.M. cat text entry."""
+"""The funniest one-line text from a cat at 3 AM."""
 
 import os
 
-ENTRY = (
-    "been staring at the corner for 20 minutes. don't ask. "
-    "also, the other cat says hi. you don't have another cat."
+LINE = (
+    "3:04 AM. I have knocked your water glass off the table. "
+    "This is not a drill, it is a lifestyle."
 )
 
 
 def main() -> None:
-    # One line, within the 120-character limit.
-    assert 1 <= len(ENTRY) <= 120 and "\n" not in ENTRY
+    assert len(LINE) <= 120
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-    print(ENTRY)
+        fh.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
