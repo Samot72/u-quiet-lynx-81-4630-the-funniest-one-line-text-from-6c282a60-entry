@@ -9,6 +9,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # One line, within the 120-character limit.
     assert 1 <= len(ENTRY) <= 120 and "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:

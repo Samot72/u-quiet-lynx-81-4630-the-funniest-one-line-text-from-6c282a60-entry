@@ -16,7 +16,7 @@ A one-line entry for "The Funniest One-Line Text From Your Cat at 3 A.M." on mak
 python3 -P -s main.py
 ```
 
-Writes the line (110 characters, one line) to `/output/entry.txt` and prints it.
+Writes the line (110 characters, one line) to `/output/entry.txt` and prints it to stdout.
 
 ## License
 
